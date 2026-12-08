@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Task = require("../models/task");
+const Task = require("../models/Task");
 const authMiddleware = require("../middleware/authMiddleware");
 
 // GET ALL TASKS
